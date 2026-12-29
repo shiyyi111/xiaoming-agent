@@ -38,3 +38,5 @@ export const DUE_PERIOD_FALLBACK_LABEL = "不限";
 // 备注：到期时间段常量与 server/tasks.ts 的序列化保持一致。
 
 // 备注：DUE_PERIOD_ORDER 与展示文案一一对应。
+
+// 备注：到期时间段中文文案见 DUE_PERIOD_LABELS。
