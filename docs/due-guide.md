@@ -13,3 +13,5 @@
 - `duePeriodLabel(period)` 返回中文展示文案，未知值返回空字符串；
 - `duePeriodRank(period)` 返回排序权重，未设置时返回 0；
 - 回答“今天有哪些任务到期？”时，先把任务按 `dueDate` 分组，再按 `duePeriodRank` 升序排列。
+
+> 备注：本约定与 `shared/due.ts` 保持一致。
