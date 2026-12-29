@@ -36,3 +36,5 @@ export const DUE_PERIOD_FALLBACK_LABEL = "不限";
 // 说明：DUE_PERIOD_FALLBACK_LABEL 仅用于展示，不参与排序与截止时间计算。
 
 // 备注：到期时间段常量与 server/tasks.ts 的序列化保持一致。
+
+// 备注：DUE_PERIOD_ORDER 与展示文案一一对应。
