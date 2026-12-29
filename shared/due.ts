@@ -28,3 +28,8 @@ export function duePeriodEnd(period: DuePeriod): string {
   if (period === "afternoon") return "18:00";
   return "24:00";
 }
+
+/** 比较两个到期时间段的先后：morning < noon < afternoon < evening；未设置（undefined）排在最前。 */
+export function compareDuePeriod(a: DuePeriod | undefined, b: DuePeriod | undefined): number {
+  return duePeriodRank(a) - duePeriodRank(b);
+}

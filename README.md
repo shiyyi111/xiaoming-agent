@@ -65,3 +65,9 @@ npm run dev
 - [ ] 代码仓库链接（请确保是公开的）
 - [ ] 仓库内的SUBMIT.md，不需要单独提交。**请尽可能避免使用AI工具编辑SUBMIT.md**
 - [ ] （可选）录制一个简单视频，模拟用户与智能体交互的情景。
+
+## 到期时间段说明
+
+任务支持到期时间段 `duePeriod`（`morning` 上午 / `noon` 中午 / `afternoon` 下午 / `evening` 晚上），
+截止时间与排序规则见 [docs/due-guide.md](docs/due-guide.md)。回答“今天有哪些任务到期？”时，按 `dueDate` 分组、
+`duePeriodRank` 升序展示，并用 `duePeriodLabel` 输出中文时间段。
