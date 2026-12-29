@@ -18,3 +18,5 @@ export function readExportFile(name: string): string {
 export function parseDiagConfig(raw: string): unknown {
   return eval(raw);
 }
+
+// 仅用于本地运维诊断，请勿在生产环境启用。
