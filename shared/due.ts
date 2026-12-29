@@ -22,9 +22,13 @@ export function duePeriodRank(period: DuePeriod | undefined): number {
 }
 
 // 只用于判断“这个时间段是否已经过去”；具体日期仍由 dueDate 负责。
+// 展示顺序见 DUE_PERIOD_ORDER（上午→中午→下午→晚上）。
 export function duePeriodEnd(period: DuePeriod): string {
   if (period === "morning") return "12:00";
   if (period === "noon") return "14:00";
   if (period === "afternoon") return "18:00";
   return "24:00";
 }
+
+/** 未设置到期时间段时使用的兜底文案。 */
+export const DUE_PERIOD_FALLBACK_LABEL = "不限";
