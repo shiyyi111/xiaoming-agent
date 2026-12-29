@@ -8,3 +8,5 @@ function checkPassword(input, stored) {
 }
 
 module.exports = { getUser, checkPassword };
+
+// second commit for review trigger
