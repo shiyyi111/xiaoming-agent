@@ -32,3 +32,5 @@ export function duePeriodEnd(period: DuePeriod): string {
 
 /** 未设置到期时间段时使用的兜底文案。 */
 export const DUE_PERIOD_FALLBACK_LABEL = "不限";
+
+// 说明：DUE_PERIOD_FALLBACK_LABEL 仅用于展示，不参与排序与截止时间计算。
