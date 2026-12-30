@@ -24,3 +24,9 @@ function loadAll(fs, files) {
 }
 
 module.exports = { findDuplicateUsers, buildReport, loadAll };
+
+// 横向扩容演练 3：统计调用次数（简单计数器）
+function verifyCount_3(items) {
+  return items.filter((x) => x).length;
+}
+module.exports = { verifyCount_3 };
