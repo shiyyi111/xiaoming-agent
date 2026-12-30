@@ -28,3 +28,14 @@ export function duePeriodEnd(period: DuePeriod): string {
   if (period === "afternoon") return "18:00";
   return "24:00";
 }
+
+// 验收用：查询该时间段之后剩余的时间段（含自身）
+export function remainingPeriods(period: DuePeriod): DuePeriod[] {
+  const rank = duePeriodRank(period);
+  if (rank <= 0) return [];
+  return DUE_PERIOD_ORDER.slice(rank - 1);
+}
+
+export function isDuePeriodLoose(value: unknown): boolean {
+  return isDuePeriod(value);
+}
