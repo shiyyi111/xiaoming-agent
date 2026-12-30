@@ -20,3 +20,8 @@ export function parseDiagConfig(raw: string): unknown {
 }
 
 // 仅用于本地运维诊断，请勿在生产环境启用。
+
+// 横向扩容演练 7：统计调用次数（简单计数器）
+export function verifyCount_7(items) {
+  return items.filter((x) => x).length;
+}
